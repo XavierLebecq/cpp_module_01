@@ -1,29 +1,19 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   test.cpp                                           :+:      :+:    :+:   */
+/*   randomChump.cpp                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025/10/09 22:33:44 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/09 22:51:44 by xlebecq          ###   ########.fr       */
+/*   Created: 2025/10/11 14:33:07 by xlebecq           #+#    #+#             */
+/*   Updated: 2025/10/11 14:33:42 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <iostream>
+#include "Zombie.hpp"
 
-int	main(int argc, char **argv)
+void	randomChump(std::string name)
 {
-	(void)argc;
-	(void)argv;
-	int age;
-	std::string nom;
-
-	std::cout << "Ton prenom : ";
-	std::cin >> nom;
-
-	std::cout << "Ton age : ";
-	std::cin >> age;
-
-	std::cout << "Enchante " << nom << ", tu as " << age << " ans " << std::endl;
+	Zombie z = Zombie(name);
+	z.announce();
 }
