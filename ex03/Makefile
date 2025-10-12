@@ -6,11 +6,11 @@
 #    By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/10 16:17:21 by xlebecq           #+#    #+#              #
-#    Updated: 2025/10/11 18:43:23 by xlebecq          ###   ########.fr        #
+#    Updated: 2025/10/12 11:33:51 by xlebecq          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = brains
+NAME = weapons
 
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98

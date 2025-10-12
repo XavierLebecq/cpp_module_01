@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/11 18:12:11 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/11 18:47:57 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/12 11:12:48 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@ class Weapon
 	private:
 		std::string type;
 	public:
+		Weapon(std::string newType);
 		const std::string	&getType();
 		void			setType(std::string newValue);
 };
